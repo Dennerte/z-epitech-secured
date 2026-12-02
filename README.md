@@ -4,6 +4,11 @@ A C key-value hash table with a custom hash function and linked-list buckets. Th
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Hash-table design with a custom hash function and linked-list buckets for collision handling.
+- Key lookup, insertion, deletion, and cleanup of allocated entries.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make and a C compiler installed:
